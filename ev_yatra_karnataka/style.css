@@ -1,0 +1,141 @@
+
+/* ==========================================
+   EV YATRA - MIDNIGHT NAVY THEME
+========================================== */
+
+.stApp {
+    background: #101827;
+    color: #F4F8FF;
+}
+
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    max-width: 1400px;
+}
+
+/* SIDEBAR */
+
+[data-testid="stSidebar"] {
+    background: #17263D;
+    border-right: 1px solid #293B55;
+}
+
+[data-testid="stSidebar"] * {
+    color: #F4F8FF;
+}
+
+/* HEADINGS */
+
+h1, h2, h3 {
+    color: #F4F8FF !important;
+    font-weight: 700;
+}
+
+/* TEXT */
+
+.stApp p {
+    color: #C5D3E8;
+}
+
+/* INPUTS */
+
+.stTextInput input,
+.stNumberInput input,
+.stTextArea textarea {
+    background: #202F46 !important;
+    color: white !important;
+    border: 1px solid #354A66 !important;
+    border-radius: 10px !important;
+}
+
+.stSelectbox div[data-baseweb="select"] {
+    background: #202F46 !important;
+    border-radius: 10px !important;
+}
+
+/* BUTTONS */
+
+.stButton button,
+.stLinkButton a {
+    background: linear-gradient(
+        135deg,
+        #20D9E8,
+        #6375FF
+    ) !important;
+
+    color: #101827 !important;
+    border: none !important;
+    border-radius: 10px !important;
+    font-weight: 700 !important;
+    transition: 0.3s ease;
+}
+
+.stButton button:hover,
+.stLinkButton a:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 18px #20D9E855;
+}
+
+/* METRIC CARDS */
+
+[data-testid="stMetric"] {
+    background: #17263D;
+    padding: 18px;
+    border: 1px solid #293B55;
+    border-radius: 14px;
+}
+
+[data-testid="stMetricLabel"] {
+    color: #AFC3DF !important;
+}
+
+[data-testid="stMetricValue"] {
+    color: #20D9E8 !important;
+}
+
+/* CONTENT CARDS */
+
+[data-testid="stVerticalBlockBorderWrapper"] {
+    background: #17263D;
+    border-color: #293B55 !important;
+    border-radius: 14px;
+}
+
+/* DIVIDERS */
+
+hr {
+    border-color: #293B55;
+}
+
+/* CHAT MESSAGES */
+
+[data-testid="stChatMessage"] {
+    background: #17263D;
+    border: 1px solid #293B55;
+    border-radius: 14px;
+}
+
+/* CHAT INPUT */
+
+[data-testid="stChatInput"] {
+    border-color: #20D9E8;
+}
+
+/* LINKS */
+
+a {
+    color: #20D9E8;
+}
+
+/* SLIDER */
+
+[data-testid="stSlider"] [role="slider"] {
+    background: #20D9E8;
+}
+
+/* FOOTER */
+
+footer {
+    visibility: hidden;
+}

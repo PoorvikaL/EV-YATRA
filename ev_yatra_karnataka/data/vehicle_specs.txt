@@ -1,0 +1,4 @@
+# Add verified model-year/variant rows in this format:
+# Brand Model and variant | battery_kWh | claimed_range_km | source/notes
+# Example below is FORMAT ONLY, not a verified vehicle specification:
+# Example EV Long Range (2025) | 50 | 400 | Replace with verified manufacturer data

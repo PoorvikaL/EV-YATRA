@@ -1,0 +1,5 @@
+streamlit>=1.37
+python-dotenv>=1.0
+requests>=2.31
+groq>=0.11
+mcp>=1.2
